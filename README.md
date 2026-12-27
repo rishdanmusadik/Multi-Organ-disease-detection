@@ -1,4 +1,4 @@
-# Pneumonia Detection Using Deep Learning
+# Multi-Organ Disease Detection Using Deep Learning
 
 An academic chest X-ray image classification project developed by **Rishdan Musadik** as part of the **Multi-Organ Disease Detection Using Deep Learning** project during a 2026 Data Science internship at IIIT Kottayam.
 
